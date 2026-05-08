@@ -1,8 +1,10 @@
-Flask
-pandas
-numpy
-scikit-learn
+flask
+flask-cors
+flask-sqlalchemy
+sqlalchemy
+joblib
 xgboost
-gunicorn
-
-
+opensmile
+numpy
+pandas
+werkzeug
